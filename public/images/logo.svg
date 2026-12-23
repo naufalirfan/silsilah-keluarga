@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Lambang Bani Yunus">
+  <title>Lambang Bani Yunus</title>
+  <defs>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EEC14B"/>
+      <stop offset="0.5" stop-color="#C59B27"/>
+      <stop offset="1" stop-color="#9B7817"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="#062C1E" stroke="url(#goldRing)" stroke-width="5"/>
+  <path d="M64 24 L92 52 L64 80 L36 52 Z" transform="translate(0 8)" stroke="#EEC14B" stroke-width="4" fill="rgba(238,193,75,0.16)"/>
+  <path d="M64 40 L80 60 L64 80 L48 60 Z" transform="translate(0 8)" fill="none" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="64" cy="68" r="7" fill="none" stroke="#EEC14B" stroke-width="3.5"/>
+  <path d="M64 75 L64 88 M64 82 L52 90 M64 82 L76 90 M52 90 L46 98 M52 90 L58 98 M76 90 L70 98 M76 90 L82 98" stroke="#EEC14B" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+</svg>
